@@ -204,11 +204,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "slip-1",          name: "Winning Slip 1",          price: "WIN",          imageSrc: "http://img.b2bpic.net/free-photo/angry-young-traveler-man-with-headphones-around-his-neck-holding-air-ticket-isolated-purple-wall-with-copy-space_141793-119750.jpg",          imageAlt: "Winning sports betting slip screenshot 1"},
+          id: "slip-1",          name: "Winning Slip 1",          price: "WIN",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780929302624-5lpwc1et.png",          imageAlt: "Winning sports betting slip screenshot 1"},
         {
-          id: "slip-2",          name: "Winning Slip 2",          price: "WIN",          imageSrc: "http://img.b2bpic.net/free-photo/joyful-young-blonde-guy-wearing-yellow-t-shirt-holding-points-tickets-isolated-pink_141793-87177.jpg",          imageAlt: "Winning sports betting slip screenshot 2"},
+          id: "slip-2",          name: "Winning Slip 2",          price: "WIN",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780929302625-h7sow16t.png",          imageAlt: "Winning sports betting slip screenshot 2"},
         {
-          id: "slip-3",          name: "Winning Slip 3",          price: "WIN",          imageSrc: "http://img.b2bpic.net/free-photo/dumbbell-barbell-smartphone-blank-screen-template-abstract-trendy-fashionable-mockup-3d-rendering-blank-phone-mobile-app_460848-8264.jpg",          imageAlt: "Winning sports betting slip screenshot 3"},
+          id: "slip-3",          name: "Winning Slip 3",          price: "WIN",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780929302625-q5uq452y.png",          imageAlt: "Winning sports betting slip screenshot 3"},
         {
           id: "slip-4",          name: "Winning Slip 4",          price: "WIN",          imageSrc: "http://img.b2bpic.net/free-photo/gambling-football-game-bet-concept_53876-123864.jpg",          imageAlt: "Winning sports betting slip screenshot 4"},
         {
