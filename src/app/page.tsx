@@ -76,8 +76,7 @@ export default function LandingPage() {
           name: "Isidora M.",          handle: "@ProTipster",          testimonial: "Their expert team is truly phenomenal. BETMASTER delivers on every promise, making every bet count.",          rating: 5,
           imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-charming-female-isolated_176474-79286.jpg",          imageAlt: "Avatar of Isidora M."},
         {
-          name: "Dusan K.",          handle: "@WinStreak",          testimonial: "Joined the Telegram channel and haven't looked back. Consistent wins and professional guidance. 5 stars!",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-handsome-sportsman-holds-hand-chin-dark-background_613910-5321.jpg",          imageAlt: "Avatar of Dusan K."},
+          name: "Dusan K.",          handle: "@WinStreak",          testimonial: "Joined the Telegram channel and haven't looked back. Consistent wins and professional guidance. 5 stars!",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-handsome-sportsman-holds-hand-chin-dark-background_613910-5321.jpg",          imageAlt: "Avatar of Dusan K."},
       ]}
       buttons={[
         {
@@ -210,11 +209,11 @@ export default function LandingPage() {
         {
           id: "slip-3",          name: "Winning Slip 3",          price: "WIN",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780929302625-q5uq452y.png",          imageAlt: "Winning sports betting slip screenshot 3"},
         {
-          id: "slip-4",          name: "Winning Slip 4",          price: "WIN",          imageSrc: "http://img.b2bpic.net/free-photo/gambling-football-game-bet-concept_53876-123864.jpg",          imageAlt: "Winning sports betting slip screenshot 4"},
+          id: "slip-4",          name: "Winning Slip 4",          price: "WIN",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780929737662-jsqx5n42.png",          imageAlt: "Winning sports betting slip screenshot 4"},
         {
-          id: "slip-5",          name: "Winning Slip 5",          price: "WIN",          imageSrc: "http://img.b2bpic.net/free-photo/social-media-concept-with-device_23-2150149032.jpg",          imageAlt: "Winning sports betting slip screenshot 5"},
+          id: "slip-5",          name: "Winning Slip 5",          price: "WIN",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780929737662-fvh7m0dc.png",          imageAlt: "Winning sports betting slip screenshot 5"},
         {
-          id: "slip-6",          name: "Winning Slip 6",          price: "WIN",          imageSrc: "http://img.b2bpic.net/free-photo/young-crazy-sports-man-happy-expression_1194-1261.jpg",          imageAlt: "Winning sports betting slip screenshot 6"},
+          id: "slip-6",          name: "Winning Slip 6",          price: "WIN",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYPibxvayVm6IPVHPlqPILdwXA/uploaded-1780929737662-lsmdzfug.png",          imageAlt: "Winning sports betting slip screenshot 6"},
       ]}
       title="Latest Winning Slips & Community Proof"
       description="Witness the consistent success of our expert predictions and the thriving community of BETMASTER winners."
