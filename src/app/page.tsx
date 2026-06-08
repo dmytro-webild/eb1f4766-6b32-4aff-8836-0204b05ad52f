@@ -76,8 +76,7 @@ export default function LandingPage() {
           name: "Isidora M.",          handle: "@ProTipster",          testimonial: "Their expert team is truly phenomenal. BETMASTER delivers on every promise, making every bet count.",          rating: 5,
           imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-charming-female-isolated_176474-79286.jpg",          imageAlt: "Avatar of Isidora M."},
         {
-          name: "Dusan K.",          handle: "@WinStreak",          testimonial: "Joined the Telegram channel and haven't looked back. Consistent wins and professional guidance. 5 stars!",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-handsome-sportsman-holds-hand-chin-dark-background_613910-5321.jpg",          imageAlt: "Avatar of Dusan K."},
+          name: "Dusan K.",          handle: "@WinStreak",          testimonial: "Joined the Telegram channel and haven't looked back. Consistent wins and professional guidance. 5 stars!",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-handsome-sportsman-holds-hand-chin-dark-background_613910-5321.jpg",          imageAlt: "Avatar of Dusan K."},
       ]}
       buttons={[
         {
@@ -158,33 +157,33 @@ export default function LandingPage() {
       useInvertedBackground={true}
       plans={[
         {
-          id: "weekly",          badge: "Standard",          price: "77€",          subtitle: "Full Week VIP Access",          features: [
-            "7 days VIP access",            "Daily predictions",            "Expert analysis",            "Telegram support"],
+          id: "weekly",          badge: "Standard",          price: "99€",          subtitle: "Full Week VIP Access",          features: [
+            "7 days VIP access",            "Daily analytical predictions",            "Expert data analysis",            "Telegram channel access"],
           buttons: [
             {
               text: "Get Weekly VIP",              href: "https://t.me/betmaster_official"},
           ],
         },
         {
-          id: "weekly-premium",          badge: "Premium",          price: "103€",          subtitle: "Full Week VIP + Fixed Matches",          features: [
-            "7 days VIP access",            "Daily predictions",            "Expert analysis",            "Telegram support",            "FIXED / EXACT MATCH (15+ Odds)"],
+          id: "weekly-premium",          badge: "Premium",          price: "139€",          subtitle: "Full Week VIP + High-Odds Special",          features: [
+            "7 days VIP access",            "Daily analytical predictions",            "Expert data analysis",            "Telegram support",            "HIGH-PROBABILITY SCORE (15+ Odds \u26a1)"],
           buttons: [
             {
               text: "Get Weekly Premium",              href: "https://t.me/betmaster_official"},
           ],
         },
         {
-          id: "monthly",          badge: "Professional",          price: "154€",          subtitle: "Full Month VIP Access",          features: [
-            "30 days VIP access",            "Daily predictions",            "In-depth analysis",            "Priority Telegram support"],
+          id: "monthly",          badge: "Professional",          price: "199€",          subtitle: "Full Month VIP Access",          features: [
+            "30 days VIP access",            "Daily analytical predictions",            "In-depth data analysis",            "Priority Telegram support"],
           buttons: [
             {
               text: "Get Monthly VIP",              href: "https://t.me/betmaster_official"},
           ],
         },
         {
-          id: "monthly-elite",          badge: "Best Value",          badgeIcon: Sparkles,
-          price: "205€",          subtitle: "GOLD Full Month VIP",          features: [
-            "30 days GOLD VIP access",            "Daily premium predictions",            "Advanced analytics",            "24/7 Elite Telegram support",            "+3 FIXED / EXACT MATCH (15+ Odds)",            "+Special Betting Book - TOP 1 in Europe"],
+          id: "monthly-elite",          badge: "GOLD",          badgeIcon: Sparkles,
+          price: "249€",          subtitle: "GOLD Full Month VIP",          features: [
+            "30 days Full VIP access",            "Daily analytical predictions",            "3x HIGH-PROBABILITY SCORE (15+ Odds)",            "Exclusive Sports Guide – #1 in Europe",            "Elite 1-on-1 Telegram support"],
           buttons: [
             {
               text: "Go GOLD Elite",              href: "https://t.me/betmaster_official"},
