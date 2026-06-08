@@ -76,7 +76,8 @@ export default function LandingPage() {
           name: "Isidora M.",          handle: "@ProTipster",          testimonial: "Their expert team is truly phenomenal. BETMASTER delivers on every promise, making every bet count.",          rating: 5,
           imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-charming-female-isolated_176474-79286.jpg",          imageAlt: "Avatar of Isidora M."},
         {
-          name: "Dusan K.",          handle: "@WinStreak",          testimonial: "Joined the Telegram channel and haven't looked back. Consistent wins and professional guidance. 5 stars!",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-handsome-sportsman-holds-hand-chin-dark-background_613910-5321.jpg",          imageAlt: "Avatar of Dusan K."},
+          name: "Dusan K.",          handle: "@WinStreak",          testimonial: "Joined the Telegram channel and haven't looked back. Consistent wins and professional guidance. 5 stars!", rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-handsome-sportsman-holds-hand-chin-dark-background_613910-5321.jpg",          imageAlt: "Avatar of Dusan K."},
       ]}
       buttons={[
         {
