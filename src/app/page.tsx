@@ -50,7 +50,7 @@ export default function LandingPage() {
       logoAlt="BETMASTER Logo"
       brandName="BETMASTER"
       button={{
-        text: "GET INSTANT ACCESS",        href: "https://t.me/betmaster_official"}}
+        text: "GET INSTANT ACCESS",        href: "https://t.me/+i2faoUvw3okzYWE0"}}
       animateOnLoad={true}
     />
   </div>
@@ -76,12 +76,11 @@ export default function LandingPage() {
           name: "Isidora M.",          handle: "@ProTipster",          testimonial: "Their expert team is truly phenomenal. BETMASTER delivers on every promise, making every bet count.",          rating: 5,
           imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-charming-female-isolated_176474-79286.jpg",          imageAlt: "Avatar of Isidora M."},
         {
-          name: "Dusan K.",          handle: "@WinStreak",          testimonial: "Joined the Telegram channel and haven't looked back. Consistent wins and professional guidance. 5 stars!",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-handsome-sportsman-holds-hand-chin-dark-background_613910-5321.jpg",          imageAlt: "Avatar of Dusan K."},
+          name: "Dusan K.",          handle: "@WinStreak",          testimonial: "Joined the Telegram channel and haven't looked back. Consistent wins and professional guidance. 5 stars!",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-handsome-sportsman-holds-hand-chin-dark-background_613910-5321.jpg",          imageAlt: "Avatar of Dusan K."},
       ]}
       buttons={[
         {
-          text: "GET INSTANT ACCESS TO TELEGRAM",          href: "https://t.me/betmaster_official"},
+          text: "GET INSTANT ACCESS TO TELEGRAM",          href: "https://t.me/+i2faoUvw3okzYWE0"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/golden-sky-cloud-background_1017-3389.jpg"
       imageAlt="Abstract golden crown and fire accents on a black background"
@@ -162,15 +161,15 @@ export default function LandingPage() {
             "7 days VIP access",            "Daily analytical predictions",            "Expert data analysis",            "Telegram channel access"],
           buttons: [
             {
-              text: "Get Weekly VIP",              href: "https://t.me/betmaster_official"},
+              text: "Get Weekly VIP",              href: "https://t.me/+i2faoUvw3okzYWE0"},
           ],
         },
         {
           id: "weekly-premium",          badge: "Premium",          price: "139€",          subtitle: "Full Week VIP + High-Odds Special",          features: [
-            "7 days VIP access",            "Daily analytical predictions",            "Expert data analysis",            "Telegram support",            "HIGH-PROBABILITY SCORE (15+ Odds \u26a1)"],
+            "7 days VIP access",            "Daily analytical predictions",            "Expert data analysis",            "Telegram support",            "HIGH-PROBABILITY SCORE (15+ Odds ⚡)"],
           buttons: [
             {
-              text: "Get Weekly Premium",              href: "https://t.me/betmaster_official"},
+              text: "Get Weekly Premium",              href: "https://t.me/+i2faoUvw3okzYWE0"},
           ],
         },
         {
@@ -178,7 +177,7 @@ export default function LandingPage() {
             "30 days VIP access",            "Daily analytical predictions",            "In-depth data analysis",            "Priority Telegram support"],
           buttons: [
             {
-              text: "Get Monthly VIP",              href: "https://t.me/betmaster_official"},
+              text: "Get Monthly VIP",              href: "https://t.me/+i2faoUvw3okzYWE0"},
           ],
         },
         {
@@ -187,7 +186,7 @@ export default function LandingPage() {
             "30 days Full VIP access",            "Daily analytical predictions",            "3x HIGH-PROBABILITY SCORE (15+ Odds)",            "Exclusive Sports Guide – #1 in Europe",            "Elite 1-on-1 Telegram support"],
           buttons: [
             {
-              text: "Go GOLD Elite",              href: "https://t.me/betmaster_official"},
+              text: "Go GOLD Elite",              href: "https://t.me/+i2faoUvw3okzYWE0"},
           ],
         },
       ]}
@@ -257,7 +256,7 @@ export default function LandingPage() {
       text="Ready to take your betting to the elite level? Join the exclusive BETMASTER Telegram channel for instant access to premium predictions, expert analysis, and winning slips. Don't just bet, master your game."
       buttons={[
         {
-          text: "Join Our Telegram Channel Now",          href: "https://t.me/betmaster_official"},
+          text: "Join Our Telegram Channel Now",          href: "https://t.me/+i2faoUvw3okzYWE0"},
       ]}
     />
   </div>
@@ -291,7 +290,7 @@ export default function LandingPage() {
         {
           title: "Connect",          items: [
             {
-              label: "Join Telegram",              href: "https://t.me/betmaster_official"},
+              label: "Join Telegram",              href: "https://t.me/+i2faoUvw3okzYWE0"},
             {
               label: "Contact Support",              href: "#telegram"},
           ],
